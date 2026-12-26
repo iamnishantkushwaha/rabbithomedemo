@@ -1,6 +1,6 @@
 # Rabbit Home Lifts: home page concept
 
-Concept demo by ADRS Techno. This is not the live Rabbit Home Lifts website.
+Concept demo by Skylar Softech. This is not the live Rabbit Home Lifts website.
 
 Open `index.html` in a browser. It is a single self-contained file (only the web font needs internet).
 
